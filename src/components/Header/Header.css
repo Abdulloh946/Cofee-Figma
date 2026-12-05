@@ -1,0 +1,58 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  height: 95px;
+  background: #080808;
+}
+
+.header-container {
+  width: 85%;
+  height: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  width: 150px;
+  height: 65px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 30px;
+}
+
+.header-nav a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.header-nav .active {
+  color: red;
+}
+
+.header-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.search-btn,
+.cart-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.cart-btn span {
+  color: red;
+  font-size: 12px;
+}
