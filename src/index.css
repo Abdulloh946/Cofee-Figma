@@ -1,5 +1,117 @@
-*{
-  margin: 0;
-  padding: 0;
+* {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #171313;
+  background: #fff;
+}
+
+button, a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 55px 10%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.2)),
+    url("./assets/hero-coffee.webp") center 48% / cover no-repeat,
+    #120805;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: #e85b48;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.1;
+  margin: 12px 0;
+}
+
+.hero-text > p:not(.eyebrow) {
+  color: #ddd;
+  line-height: 1.7;
+  max-width: 400px;
+}
+
+.primary-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 22px;
+  color: white;
+  background: #e65342;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.footer {
+  color: #eee;
+  background: #100604;
+  padding: 35px 8% 15px;
+  background-image: linear-gradient(rgba(16,6,4,.92), rgba(16,6,4,.95));
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 30px;
+  padding-bottom: 25px;
+}
+
+.footer-inner strong {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.footer-inner p,
+.footer-inner small {
+  color: #c6bdb9;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.footer-brand strong {
+  color: #e85b48;
+  font-size: 18px;
+}
+
+.copyright {
+  border-top: 1px solid #4a3731;
+  text-align: center;
+  padding-top: 15px;
+  font-size: 10px;
+  color: #c6bdb9;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 350px;
+    padding: 40px 7%;
+  }
+
+  .footer-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
